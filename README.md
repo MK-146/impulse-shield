@@ -1,10 +1,10 @@
 # Sneaky-Trap & Impulse Shield (Chrome Extension · Manifest V3)
 
-A local-first Chrome extension built step-by-step to spot sneaky free trials, translate checkout prices into real hours of your work, pause late-night impulse buys, and track cancel reminders.
+A local-first Chrome extension that spots sneaky free trials, translates checkout prices into real hours of your work, pauses late-night impulse buys, and tracks cancel reminders.
+
+**Website and live demo:** https://mk-146.github.io/impulse-shield/
 
 ## Install (from a GitHub release)
-
-Website: https://mk-146.github.io/impulse-shield/
 
 1. Download `impulse-shield-<version>.zip` from the [latest release](https://github.com/MK-146/impulse-shield/releases/latest).
 2. Unzip it into a folder you will keep (Chrome loads the extension from that folder, so do not delete it).
