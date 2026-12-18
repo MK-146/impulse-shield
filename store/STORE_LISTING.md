@@ -49,7 +49,7 @@ Tick **Website content** only (page text is analysed locally; a fine-print excer
 Certify all three: not sold to third parties, not used for unrelated purposes, not used for creditworthiness or lending.
 
 ## Privacy policy URL
-Host `store/PRIVACY_POLICY.md` publicly (e.g. GitHub Pages or a Gist) and paste its URL. Add your support email to it first.
+https://gist.github.com/MK-146/ec935c6cee1373382067fce0aaf1e5fb (public Gist of `store/PRIVACY_POLICY.md`).
 
 ## Graphics (in `store/assets/`)
 - Screenshots 1280×800: `screenshot-1-trap-card.png`, `screenshot-2-pause-modal.png`, `screenshot-3-work-hours.png`, `screenshot-4-dashboard.png`

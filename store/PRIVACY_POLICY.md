@@ -50,4 +50,4 @@ the extension sends that page's title, address and a fine-print excerpt (up to 3
 
 ## Contact
 
-Questions about this policy: **[your support email]**
+Questions about this policy: madhveshkanjariya@gmail.com

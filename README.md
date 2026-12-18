@@ -2,6 +2,16 @@
 
 A local-first Chrome extension built step-by-step to spot sneaky free trials, translate checkout prices into real hours of your work, pause late-night impulse buys, and track cancel reminders.
 
+## Install (from a GitHub release)
+
+1. Download `impulse-shield-<version>.zip` from the [latest release](https://github.com/MK-146/impulse-shield/releases/latest).
+2. Unzip it into a folder you will keep (Chrome loads the extension from that folder, so do not delete it).
+3. Open `chrome://extensions` and turn on **Developer mode** (top right).
+4. Click **Load unpacked** and select the unzipped folder (the one that contains `manifest.json`).
+5. Pin **Impulse Shield** from the puzzle-piece menu.
+
+To update, unzip the new release over the same folder and click the reload icon on the extension's card. Chrome may show a "developer mode extensions" notice at startup; that is expected for extensions installed this way.
+
 ## Project Structure
 
 - `extension/` — Load this folder directly in `chrome://extensions` (**Developer mode** → **Load unpacked**)
