@@ -40,6 +40,14 @@ for (const name of ["icon48.png", "icon128.png"]) {
 }
 
 fs.cpSync(path.join(ROOT, "demo"), path.join(OUT, "demo"), { recursive: true });
+// Give the demo pages the site icon (otherwise browsers request a missing /favicon.ico).
+for (const name of fs.readdirSync(path.join(OUT, "demo")).filter((n) => n.endsWith(".html"))) {
+  const file = path.join(OUT, "demo", name);
+  const html = fs.readFileSync(file, "utf8");
+  if (!/rel="icon"/.test(html)) {
+    fs.writeFileSync(file, html.replace("</head>", '  <link rel="icon" type="image/png" href="../assets/icon48.png" />\n</head>'));
+  }
+}
 
 // --- Minimal Markdown -> HTML for the privacy policy (headings, lists, tables, bold, code, links).
 function escapeHtml(s) {
