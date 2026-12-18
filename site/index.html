@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impulse Shield · Spot sneaky free trials before they charge you</title>
+  <meta name="description" content="A free, private Chrome extension that spots sneaky free-trial traps, shows prices as hours of your work, and helps you pause before impulse buys." />
+  <meta property="og:title" content="Impulse Shield" />
+  <meta property="og:description" content="Spot sneaky free trials. See prices in work hours. Pause before you buy." />
+  <meta property="og:image" content="assets/promo-small-440x280.png" />
+  <link rel="icon" type="image/png" href="assets/icon48.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./">
+        <img src="assets/icon48.png" alt="" width="28" height="28" />
+        <span>Impulse Shield</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="demo/">Try the demo</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="__REPO_URL__" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free Chrome extension · v__VERSION__</p>
+          <h1>Spot sneaky free trials before they charge you.</h1>
+          <p class="lead">
+            Impulse Shield reads the fine print while you shop. It flags hidden auto-renewals,
+            pre-ticked add-ons and fake countdowns, shows every price as hours of your work,
+            and gives you a calm five-second pause before you click <em>Buy</em>.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="__ZIP_URL__">Download v__VERSION__ (.zip)</a>
+            <a class="btn btn-ghost" href="#install">How to install</a>
+          </div>
+          <p class="fine">No account. No tracking. Everything runs inside your browser.</p>
+        </div>
+        <figure class="hero-shot">
+          <img src="assets/screenshot-2-pause-modal.png" alt="Impulse Shield pausing a 'Start My 7-Day Free Trial' click and listing the traps it found: sneaky auto-renewal, $0 today decoy, hard-to-cancel rules, pre-checked extra." width="1280" height="800" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>What it catches</h2>
+        <p class="section-lead">It checks the page you are on for ten dark patterns. The big ones:</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Sneaky auto-renewals</h3>
+            <p>"7-day free trial" that quietly becomes $19.99/month. You see the real price and the date it starts.</p>
+          </article>
+          <article class="feature">
+            <h3>"$0 due today" decoys</h3>
+            <p>Big zero up top, recurring charge buried below. The shield puts them side by side.</p>
+          </article>
+          <article class="feature">
+            <h3>Hard-to-cancel rules</h3>
+            <p>Phone-only cancellation, written notice, non-refundable terms, lock-in contracts and cancellation fees.</p>
+          </article>
+          <article class="feature">
+            <h3>Pre-ticked extras</h3>
+            <p>Paid protection plans and memberships already checked for you at checkout.</p>
+          </article>
+          <article class="feature">
+            <h3>Monthly-price illusions</h3>
+            <p>"$12/mo" in giant text, $144 billed upfront for the year in small print.</p>
+          </article>
+          <article class="feature">
+            <h3>Pressure tricks</h3>
+            <p>Countdown timers, "only 2 left", hidden service fees and guilt-trip "No thanks" buttons.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap split">
+        <div>
+          <h2>See prices in hours of your life</h2>
+          <p>
+            Enter your hourly take-home pay once. From then on, a $142.99 cart reads
+            <strong>"7h 9m of your work"</strong>. Works with $, €, £ and ₹.
+          </p>
+          <ul class="ticks">
+            <li><strong>Pause &amp; Think:</strong> risky "Start trial" or "Place order" clicks wait five seconds, or until tomorrow.</li>
+            <li><strong>Cancel reminders:</strong> desktop alerts 48 hours and 24 hours before a trial bills, plus calendar (.ics) export.</li>
+            <li><strong>Cooling-Off Vault:</strong> park a purchase overnight and track the money you didn't spend.</li>
+            <li><strong>Fine-print reader:</strong> pulls out the billing and cancellation clauses. Optional AI summary with your own Gemini key.</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="assets/screenshot-3-work-hours.png" alt="Checkout page with the Impulse Shield card showing $142.99 equals 7 hours 9 minutes of work, plus urgency and pre-checked add-on warnings." width="1280" height="800" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Your dashboard</h2>
+        <p class="section-lead">Trial countdowns, the Cooling-Off Vault, money saved, and all settings in one tab.</p>
+        <figure class="shot wide">
+          <img src="assets/screenshot-4-dashboard.png" alt="Impulse Shield dashboard with money saved, active trial alarms, a trial countdown and a Cooling-Off Vault item." width="1280" height="800" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="install" class="section alt">
+      <div class="wrap">
+        <h2>Install in one minute</h2>
+        <p class="section-lead">Impulse Shield is installed straight from GitHub, not the Chrome Web Store.</p>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <div><strong>Download</strong> <a href="__ZIP_URL__">impulse-shield-__VERSION__.zip</a> and unzip it into a folder you will keep.</div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div><strong>Open</strong> <code>chrome://extensions</code> in Chrome (or <code>edge://extensions</code> in Edge) and turn on <strong>Developer mode</strong>.</div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div><strong>Click Load unpacked</strong> and pick the unzipped folder, the one that contains <code>manifest.json</code>.</div>
+          </li>
+          <li>
+            <span class="num">4</span>
+            <div><strong>Pin it</strong> from the puzzle-piece menu, then open the <a href="demo/">demo playground</a> to see it work.</div>
+          </li>
+        </ol>
+        <p class="note">
+          To update, unzip the new release over the same folder and click the reload icon on the extension's card.
+          Chrome may show a "developer mode extensions" notice at startup; that is normal for extensions installed this way.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap privacy-box">
+        <div>
+          <h2>Private by design</h2>
+          <p>
+            All page analysis runs inside your browser. Your settings, reminders and vault stay on your device.
+            The extension makes no network requests at all, unless you add your own Gemini API key and click
+            "Deep-Read Fine Print".
+          </p>
+        </div>
+        <a class="btn btn-ghost" href="privacy.html">Read the privacy policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Impulse Shield v__VERSION__</span>
+      <span>
+        <a href="__REPO_URL__">Source on GitHub</a> ·
+        <a href="__REPO_URL__/releases">Releases</a> ·
+        <a href="privacy.html">Privacy</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

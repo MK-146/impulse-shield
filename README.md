@@ -4,6 +4,8 @@ A local-first Chrome extension built step-by-step to spot sneaky free trials, tr
 
 ## Install (from a GitHub release)
 
+Website: https://mk-146.github.io/impulse-shield/
+
 1. Download `impulse-shield-<version>.zip` from the [latest release](https://github.com/MK-146/impulse-shield/releases/latest).
 2. Unzip it into a folder you will keep (Chrome loads the extension from that folder, so do not delete it).
 3. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -25,6 +27,7 @@ To update, unzip the new release over the same folder and click the reload icon 
 - `tests/` — Node unit tests, plus `tests/e2e/` real-Chrome end-to-end tests
 - `scripts/` — `package.mjs` (store zip) and `store-assets.mjs` (screenshots)
 - `store/` — Privacy policy, store listing copy and graphics
+- `site/` — GitHub Pages landing page; `node scripts/build-site.mjs` builds `_site/` (deployed by `.github/workflows/pages.yml`)
 
 ## Quick Start
 
