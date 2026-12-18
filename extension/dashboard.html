@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impulse Shield · Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Shield icon" class="brand-icon" />
+        <div>
+          <h1>Impulse Shield Control Center</h1>
+          <p>Trial reminders, Cooling-Off Vault, calendar export and settings</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="test-alert-btn" class="btn btn-secondary" type="button">Test Desktop Alert</button>
+        <button id="export-json-btn" class="btn btn-secondary" type="button">Export JSON</button>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card accent-green">
+        <div class="stat-label">Money Saved (Dodged Buys)</div>
+        <div id="stat-saved" class="stat-value">$0</div>
+        <div id="stat-dodged-sub" class="stat-sub">0 impulse purchases skipped</div>
+      </div>
+      <div class="stat-card accent-amber">
+        <div class="stat-label">Active Trial Alarms</div>
+        <div id="stat-trials" class="stat-value">0</div>
+        <div id="stat-trials-sub" class="stat-sub">0 cancelled so far</div>
+      </div>
+      <div class="stat-card accent-blue">
+        <div class="stat-label">Cooling-Off Vault</div>
+        <div id="stat-vault" class="stat-value">0</div>
+        <div class="stat-sub">Paused overnight for clearer judgment</div>
+      </div>
+    </section>
+
+    <main class="main-grid">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Trial Countdown Timeline</h2>
+            <p>Export any deadline to Google/Apple/Outlook Calendar with 1 click.</p>
+          </div>
+        </div>
+        <div id="trials-container" class="item-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Cooling-Off Vault</h2>
+            <p>Late-night and high-risk items you paused to think over.</p>
+          </div>
+        </div>
+        <div id="vault-container" class="item-list"></div>
+      </section>
+    </main>
+
+    <section class="panel settings-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Shield Settings &amp; Privacy</h2>
+          <p>Everything stays on this device in Chrome storage. Nothing is sent anywhere unless you add a Gemini key and click "Deep-Read Fine Print".</p>
+        </div>
+        <span id="settings-saved-msg" class="saved-msg hidden">Settings saved!</span>
+      </div>
+
+      <form id="settings-form" class="settings-grid">
+        <label class="field">
+          <span>Currency</span>
+          <select id="set-currency">
+            <option value="$">$ (USD)</option>
+            <option value="₹">₹ (INR)</option>
+            <option value="€">€ (EUR)</option>
+            <option value="£">£ (GBP)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Hourly Take-Home Pay</span>
+          <input id="set-hourly-rate" type="number" min="1" step="any" required />
+        </label>
+
+        <label class="field">
+          <span>Late-Night Start (Hour 0–23)</span>
+          <input id="set-curfew-start" type="number" min="0" max="23" required />
+        </label>
+
+        <label class="field">
+          <span>Late-Night End (Hour 0–23)</span>
+          <input id="set-curfew-end" type="number" min="0" max="23" required />
+        </label>
+
+        <label class="field field-wide">
+          <span>Pause Modal Behavior</span>
+          <select id="set-pause-mode">
+            <option value="smart">Smart (Pause on High-Risk Traps or Late-Night Hours)</option>
+            <option value="always">Always Pause on Any Checkout / Trial Button</option>
+            <option value="off">Off (Show Floating Shield Card Only)</option>
+          </select>
+        </label>
+
+        <label class="field field-wide">
+          <span>Trusted Sites Allowlist (one domain per line, e.g. mybank.com)</span>
+          <textarea id="set-allowlist" rows="3" placeholder="example.com&#10;trusted-store.org"></textarea>
+        </label>
+
+        <label class="field field-wide">
+          <span>Optional Gemini API Key (leave blank for 100% offline mode). When set, clicking "Deep-Read Fine Print" sends that page's title, address and fine-print text to Google Gemini.</span>
+          <input id="set-gemini-key" type="password" autocomplete="off" placeholder="AIza... (optional)" />
+        </label>
+
+        <div class="field field-wide settings-actions">
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="engine/trialStore.js"></script>
+  <script src="engine/vaultAndCalendar.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

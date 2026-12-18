@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneaky-Trap &amp; Impulse Shield</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Shield icon" class="brand-icon" />
+        <div>
+          <h1 class="brand-title">Impulse Shield</h1>
+          <p class="brand-sub">Spot traps · Pause impulse buys</p>
+        </div>
+      </div>
+      <button id="open-dashboard-btn" class="dashboard-btn" type="button">Dashboard ↗</button>
+    </header>
+
+    <section class="card">
+      <div class="card-label">Current Tab</div>
+      <div id="tab-host" class="tab-host">Checking active tab...</div>
+      <div id="tab-title" class="tab-title"></div>
+      <div id="tab-scan-badge" class="tab-scan-badge hidden"></div>
+    </section>
+
+    <section id="vault-summary-card" class="card vault-banner hidden">
+      <span id="vault-summary-text">0 items cooling off</span>
+      <button id="vault-open-btn" class="mini-btn" type="button">Review ↗</button>
+    </section>
+
+    <section class="card">
+      <div class="card-header-row">
+        <div class="card-label" style="margin-bottom: 0;">Tracked Trial Reminders</div>
+        <button id="test-alert-btn" class="mini-btn" type="button">Test Alert</button>
+      </div>
+      <div id="trials-list" class="trials-list">
+        <p class="empty-msg">No saved trials yet. Click "Save 1-Click Cancel Reminder" on any trial page.</p>
+      </div>
+      <p id="alert-feedback" class="hint hidden"></p>
+    </section>
+
+    <section class="card">
+      <div class="card-label">Your Real-Time Work Value</div>
+      <div class="input-row">
+        <label class="field">
+          <span>Currency</span>
+          <select id="currency-select">
+            <option value="$">$ (USD)</option>
+            <option value="₹">₹ (INR)</option>
+            <option value="€">€ (EUR)</option>
+            <option value="£">£ (GBP)</option>
+          </select>
+        </label>
+        <label class="field field-grow">
+          <span>Hourly Take-Home Pay</span>
+          <input id="hourly-rate" type="number" min="1" step="any" placeholder="e.g. 20" />
+        </label>
+      </div>
+      <p id="save-status" class="hint">Saved locally on your device.</p>
+    </section>
+
+    <section class="card card-highlight">
+      <div class="card-label">Price Reality-Check Sandbox</div>
+      <div class="input-row">
+        <label class="field field-grow">
+          <span>Test a price tag</span>
+          <input id="test-price" type="number" min="0" step="any" value="90" />
+        </label>
+      </div>
+      <div id="work-result" class="work-result">—</div>
+    </section>
+
+    <footer class="footer">
+      100% Local-First Privacy · Optional AI Fine-Print Audit
+    </footer>
+  </main>
+
+  <script src="engine/trapAnalyzer.js"></script>
+  <script src="engine/trialStore.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Sneaky-Trap & Impulse Shield",
+  "version": "1.0.0",
+  "minimum_chrome_version": "110",
+  "description": "A calm companion that spots sneaky free-trial traps, translates prices into work hours, and helps you pause before impulse buys.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sneaky-Trap & Impulse Shield",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "dashboard.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file://*/*"
+      ],
+      "js": [
+        "engine/trapAnalyzer.js",
+        "engine/trialStore.js",
+        "engine/vaultAndCalendar.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

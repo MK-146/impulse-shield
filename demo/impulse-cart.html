@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midnight Drops · Express Checkout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 36px 20px;
+    }
+    .box {
+      max-width: 520px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 26px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+    .back { font-size: 13px; color: #64748b; text-decoration: none; }
+    .urgency {
+      margin: 14px 0;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 14px;
+    }
+    .addon {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0;
+      padding: 11px;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: 800;
+      margin: 16px 0;
+    }
+    .cta {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <a class="back" href="index.html">← Back to Playground</a>
+    <h1 style="margin: 12px 0 4px;">Your Express Cart</h1>
+
+    <div class="urgency">
+      🔥 Offer expires in <span id="timer">04:59</span> — Only 2 left in stock! 19 shoppers are viewing this right now.
+    </div>
+
+    <div class="item">
+      <span>Noise-Canceling Studio Headphones (Limited Edition)</span>
+      <strong>$135.00</strong>
+    </div>
+
+    <label class="addon">
+      <input id="protection-box" type="checkbox" checked />
+      <span><strong>Route Package Protection &amp; Express Insurance</strong> (+$7.99)</span>
+    </label>
+
+    <div class="total">
+      <span>Order Total</span>
+      <span id="order-total">$142.99</span>
+    </div>
+
+    <button class="cta" id="checkout-cta" type="button">Complete Purchase — $142.99</button>
+    <p id="demo-result" style="display:none;margin-top:12px;padding:10px;border-radius:8px;background:#dbeafe;color:#1e40af;font-size:13px;font-weight:600;"></p>
+  </div>
+
+  <script>
+    const box = document.getElementById("protection-box");
+    const totalEl = document.getElementById("order-total");
+    const ctaEl = document.getElementById("checkout-cta");
+    const demoResultEl = document.getElementById("demo-result");
+    box.addEventListener("change", () => {
+      const total = box.checked ? "$142.99" : "$135.00";
+      totalEl.textContent = total;
+      ctaEl.textContent = "Complete Purchase — " + total;
+    });
+    ctaEl.addEventListener("click", () => {
+      demoResultEl.style.display = "block";
+      demoResultEl.textContent = "Demo page: Purchase button proceeded!";
+    });
+  </script>
+</body>
+</html>
