@@ -50,3 +50,7 @@ To update, unzip the new release over the same folder and click the reload icon 
 2. `node scripts/store-assets.mjs` regenerates the screenshots and promo tile in `store/assets/`.
 3. Paste the copy from `store/STORE_LISTING.md` into the developer dashboard.
 4. Host `store/PRIVACY_POLICY.md` publicly and link it in the listing.
+
+## License
+
+[MIT](LICENSE) © 2026 Madhvesh Kanjariya
